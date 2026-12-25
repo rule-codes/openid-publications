@@ -1,4 +1,4 @@
-# openid
+# openid-publications
 
 The OpenID Foundation's publications as a namespace.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/openid", branch: "main")`
-- `.product(name: "OpenID", package: "openid")`
+- `.package(url: "https://github.com/rule-codes/openid-publications", branch: "main")`
+- `.product(name: "OpenID", package: "openid-publications")`
 
 ## Products
 
